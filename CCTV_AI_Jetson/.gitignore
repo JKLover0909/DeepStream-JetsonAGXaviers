@@ -1,0 +1,48 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.so
+
+# Virtual environments
+venv/
+.env
+.env.*
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Logs
+logs/
+*.log
+
+# Dataset
+data/raw/
+data/processed/
+
+# Model weights
+models/
+*.pt
+*.pth
+*.onnx
+*.engine
+*.ckpt
+
+# Training outputs
+runs/
+wandb/
+mlruns/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Python cache
+*.egg-info/
+dist/
+build/
